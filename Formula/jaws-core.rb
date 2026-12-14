@@ -1,7 +1,7 @@
 class JawsCore < Formula
   desc "JAWS V2 Core and Beacon operator CLI"
   homepage "https://github.com/Jaws-Platform/core"
-  version "0.31.0"
+  version "0.39.0"
   license "MIT"
 
   keg_only "the jaws command must be selected explicitly when JAWS V1 is installed"
@@ -9,13 +9,13 @@ class JawsCore < Formula
   depends_on :macos
 
   on_arm do
-    url "https://github.com/Jaws-Platform/core/releases/download/v0.31.0/jaws-core-v0.31.0-darwin-arm64.tar.gz"
-    sha256 "bc9ef2acf8d5a016553d20299654e7f193f68d3abfb29035aed7c9abbf2a934f"
+    url "https://github.com/Jaws-Platform/core/releases/download/v0.39.0/jaws-core-v0.39.0-darwin-arm64.tar.gz"
+    sha256 "f25dc5197fec90755b34465fc928e88f604f8df76796b885819bc14e30018ba7"
   end
 
   on_intel do
-    url "https://github.com/Jaws-Platform/core/releases/download/v0.31.0/jaws-core-v0.31.0-darwin-amd64.tar.gz"
-    sha256 "c4d15dd760ebfcb0574b562ca2ea6a24dcff07cf974a70734b8d5ca118aaddb3"
+    url "https://github.com/Jaws-Platform/core/releases/download/v0.39.0/jaws-core-v0.39.0-darwin-amd64.tar.gz"
+    sha256 "0a852308e5b7c7636ca4b8297cfc56e27baa0bb00ab13ea5d6c70f986c848dc9"
   end
 
   def install
